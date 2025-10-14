@@ -1,2 +1,2 @@
-# day-one-of-java
+# Java Training
 to develop the java programming skill
